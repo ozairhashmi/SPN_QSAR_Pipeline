@@ -1,0 +1,5 @@
+threshold,model,method,n_features,n_rows_explained,rasar_share_of_total_abs_shap,top_feature,top_feature_block,train_test_rho,unstable_in_top20
+1uM,Logistic_elastic_net,linear coefficients (exact),87,2080,0.288,RASAR_wmean_activity_k,rasar,0.9762,0
+1uM,XGBoost,TreeSHAP (exact),87,2080,0.5317,RASAR_wmean_activity_k,rasar,0.9636,0
+10uM,Logistic_elastic_net,linear coefficients (exact),86,2758,0.3333,RASAR_frac_active_k,rasar,0.9735,0
+10uM,XGBoost,TreeSHAP (exact),86,2758,0.6173,RASAR_wmean_activity_k,rasar,0.9783,0

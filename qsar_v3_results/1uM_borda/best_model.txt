@@ -1,0 +1,7 @@
+LightGBM
+selected on cluster-grouped cross-validated MCC: 0.3327 +/- 0.1698
+hold-out MCC 0.3840 (scored once, after selection)
+class-weight arm: balanced
+threshold rule cv_mcc_optimal = 0.4300 -> hold-out MCC 0.3889, sens 0.506, spec 0.862
+threshold rule cv_sensitivity_0.90 = 0.0100 -> hold-out MCC 0.3858, sens 0.939, spec 0.466
+thresholds were chosen on out-of-fold training predictions, never on the hold-out

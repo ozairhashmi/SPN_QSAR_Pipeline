@@ -1,0 +1,5 @@
+model,class_weight,cv_mcc,cv_mcc_std,best_params
+Logistic (elastic net),balanced,0.3386725018098817,0.1773652456682184,"{""model__C"": ""10.0"", ""model__l1_ratio"": ""1.0""}"
+XGBoost,balanced,0.3374388618044465,0.17403136571830502,"{""model__colsample_bytree"": ""0.8"", ""model__learning_rate"": ""0.05"", ""model__max_depth"": ""3"", ""model__n_estimators"": ""600"", ""model__subsample"": ""0.8""}"
+Random Forest,balanced,0.3263044948313861,0.17002697134251424,"{""model__max_depth"": ""20"", ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": ""1"", ""model__n_estimators"": ""600""}"
+kNN,balanced,0.2972512240302577,0.15805984755341962,"{""model__n_neighbors"": ""19"", ""model__weights"": ""uniform""}"

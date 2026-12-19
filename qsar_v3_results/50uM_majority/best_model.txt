@@ -1,0 +1,7 @@
+XGBoost
+selected on cluster-grouped cross-validated MCC: 0.5413 +/- 0.1901
+hold-out MCC 0.4804 (scored once, after selection)
+class-weight arm: balanced
+threshold rule cv_mcc_optimal = 0.2950 -> hold-out MCC 0.4728, sens 0.941, spec 0.472
+threshold rule cv_sensitivity_0.90 = 0.4600 -> hold-out MCC 0.4827, sens 0.892, spec 0.596
+thresholds were chosen on out-of-fold training predictions, never on the hold-out

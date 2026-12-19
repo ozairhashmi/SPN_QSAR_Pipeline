@@ -1,0 +1,5 @@
+threshold,modi_global_1nn,modi_class_averaged,concordance_inactive,concordance_active,n,n_active
+1uM,0.8518,0.8463,0.8662,0.8264,10202,3692
+10uM,0.8595,0.8451,0.7867,0.9036,10202,6358
+50uM,0.8949,0.8483,0.755,0.9417,10202,7647
+100uM,0.9031,0.8428,0.7375,0.9481,10202,8019

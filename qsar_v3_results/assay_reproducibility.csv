@@ -1,0 +1,3 @@
+scope,groups,measurements,pooled_sd_log10,median_range_log10,pooled_sd_fold,implied_rmse_floor_pMIC
+"all repeats (same structure, same organism)",3223,15651,0.8383,0.9031,6.891,0.8383
+between documents (one value per paper),344,1958,0.7551,0.301,5.69,0.7551

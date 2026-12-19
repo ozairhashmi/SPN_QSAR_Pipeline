@@ -1,0 +1,6 @@
+n_features,is_rfecv_choice,holdout_mcc,holdout_roc_auc,composition
+43,False,0.4217,0.822,"{'mordred': 37, 'morgan2': 4, 'morgan2c': 2}"
+150,False,0.4746,0.8423,"{'mordred': 128, 'morgan2': 9, 'morgan2c': 8, 'maccs': 5}"
+372,True,0.4671,0.8423,"{'mordred': 264, 'morgan2': 44, 'morgan2c': 37, 'maccs': 27}"
+400,False,0.4537,0.8335,"{'mordred': 271, 'morgan2': 57, 'morgan2c': 45, 'maccs': 27}"
+1897,False,0.5162,0.8413,"{'morgan2': 791, 'mordred': 503, 'morgan2c': 494, 'maccs': 109}"

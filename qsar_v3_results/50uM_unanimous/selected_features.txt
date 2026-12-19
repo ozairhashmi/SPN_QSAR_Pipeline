@@ -1,0 +1,6 @@
+MACCS_89
+MACCS_90
+MACCS_95
+MorganCount_1325
+MorganCount_656
+MorganCount_869

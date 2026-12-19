@@ -1,0 +1,9 @@
+step,records,structures
+all exports combined,32220,11851
+Standard Type == MIC,24868,10966
+Assay Type == F,24829,10928
+has SMILES and numeric value,24453,10793
+drop flagged validity comments,24364,10748
+convertible to uM,24327,10731
+standardised,24274,10203
+structure x organism rows,10202,10202

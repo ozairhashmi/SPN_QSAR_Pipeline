@@ -1,0 +1,5 @@
+threshold,n_train,n_test,n_excluded,train_pct_active,test_pct_active,prevalence_shift
+1uM,8122,2080,0,38.01,29.09,-0.0892
+10uM,7444,2758,0,60.09,68.35,0.0826
+50uM,7461,2741,0,73.09,80.04,0.0696
+100uM,8133,2069,0,78.13,80.47,0.0235

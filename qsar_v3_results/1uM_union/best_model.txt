@@ -1,0 +1,7 @@
+Logistic (elastic net)
+selected on cluster-grouped cross-validated MCC: 0.3603 +/- 0.1838
+hold-out MCC 0.3451 (scored once, after selection)
+class-weight arm: balanced
+threshold rule cv_mcc_optimal = 0.6050 -> hold-out MCC 0.3185, sens 0.537, spec 0.786
+threshold rule cv_sensitivity_0.90 = 0.2450 -> hold-out MCC 0.3452, sens 0.840, spec 0.536
+thresholds were chosen on out-of-fold training predictions, never on the hold-out

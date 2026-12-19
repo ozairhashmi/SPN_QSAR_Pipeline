@@ -1,0 +1,3 @@
+strategy,n_features,jaccard_with_rfecv,shared_with_rfecv,composition
+majority,71,0.05,21,"{'maccs': 24, 'morgan2': 21, 'morgan2c': 17, 'mordred': 9}"
+rfecv,372,1.0,372,"{'mordred': 299, 'morgan2': 38, 'morgan2c': 27, 'maccs': 8}"

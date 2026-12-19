@@ -1,0 +1,7 @@
+Random Forest
+selected on cluster-grouped cross-validated MCC: 0.5443 +/- 0.1070
+hold-out MCC 0.5493 (scored once, after selection)
+class-weight arm: balanced
+threshold rule cv_mcc_optimal = 0.4950 -> hold-out MCC 0.5571, sens 0.909, spec 0.653
+threshold rule cv_sensitivity_0.90 = 0.5550 -> hold-out MCC 0.5259, sens 0.871, spec 0.696
+thresholds were chosen on out-of-fold training predictions, never on the hold-out
